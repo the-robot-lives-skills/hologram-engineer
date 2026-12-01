@@ -63,7 +63,7 @@ Add to the release/runtime stage, near `ENV MIX_ENV=prod` or `ENV PORT`:
 ENV HOLOGRAM_ENV=prod
 ```
 
-Reference: powertoys.therobotlives.com PR #12 (2026-10-11) and promptornot's `app/backend/Dockerfile`. Both lessons already live in powertoys (reference implementation) — copy its `app/Dockerfile` shape.
+Reference: copy the `app/Dockerfile` shape from a production Hologram app that already carries these lessons (keep it as the reference implementation).
 
 **Lesson 3 — no committed secrets, salts, or source maps.** Scaffold-level leaks that every generated site inherited until hologram-start-app fixed them; never reintroduce them when scaffolding or hand-rolling config:
 

@@ -71,10 +71,10 @@ This skill does NOT cover:
 - **Phoenix internals beyond the Hologram integration** (channels, contexts, Ecto schema design in depth) — use a Phoenix/Ecto skill
 - **JavaScript-framework SPAs** (React, Vue, Svelte) — see `react-engineer`
 - **Server-state LiveView / Surface** as the primary tool — this skill contrasts with them but builds in Hologram
-- **General Elixir/OTP backend architecture** — see `noizu-frameworks`
+- **General Elixir/OTP backend architecture** — see `elixir-engineer`
 
 > For React/Next.js SPA engineering, see **react-engineer**.
-> For Elixir framework and OTP backend patterns, see **noizu-frameworks**.
+> For Elixir framework and OTP backend patterns, see **elixir-engineer**.
 > For design-system / landing-page visual design, see **user-experience-engineer**.
 > For web-component (Lit) UIs, see **lit-dev**.
 
@@ -281,7 +281,7 @@ plan 3–5 style directions → prepare `.media.prompt` prompts (nano banana /
 `gemini-2.5-flash-image` preferred) → **hard gate: user approves plan +
 prompts** → generate → agent critique + user feedback loop → proceed only
 with the user-selected direction. Tool detection: `generate-media-prompt`
-CLI first, npl-mcp media tool when live, inline SVG/HTML fallback with
+CLI first, MCP media tool when live, inline SVG/HTML fallback with
 disclosed downgrade.
 
 This skill's mockups: screen style boards.
@@ -335,7 +335,7 @@ All reference paths are relative to `references/`.
 ## Related Skills
 
 - **react-engineer** — JS-framework SPAs when Hologram/Elixir isn't the stack
-- **noizu-frameworks** — Elixir/OTP backend patterns behind Hologram commands
+- **elixir-engineer** — Elixir/OTP backend patterns behind Hologram commands
 - **user-experience-engineer** — Visual design systems and landing pages
 - **lit-dev** — Standards-based web components for non-Elixir UIs
 - **skill-engineer** — Meta-skill for creating and evaluating skills
